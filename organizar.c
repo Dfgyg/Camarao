@@ -26,5 +26,4 @@ int aux[3],var[4];
         }
         cont++;
     }
-    printf("%d",var[0]
 }
