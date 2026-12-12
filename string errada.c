@@ -1,5 +1,3 @@
- Write and run C online using this editor.
-
 #include <stdio.h>
 
 int main() {
